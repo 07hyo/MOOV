@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MOOV - 장르별 추천</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header>
+      <a href="index.html" class="logo">
+        <img src="moov.png" alt="MOOV" />
+      </a>
+
+      <nav>
+        <a href="index.html" class="active">HOME</a>
+        <a href="genre.html">GENRE</a>
+        <a href="mood.html">MOOD</a>
+        <a href="artist.html">ARTIST</a>
+        <a href="top10.html">TOP10</a>
+        <a href="login.html">LOGIN</a>
+      </nav>
+    </header>
+
+    <main class="main">
+      <section class="title-section">
+        <div class="sub-title">GENRE PLAYLIST</div>
+        <h1>취향에 맞는<br />장르별 음악 추천</h1>
+        <p>
+          K-POP, POP, HIP-HOP, BAND, JAZZ, J-POP 중 원하는 장르를
+          선택해보세요.<br />
+          장르에 맞는 추천곡을 바로 확인하고 YouTube로 감상할 수 있습니다.
+        </p>
+      </section>
+
+      <section class="genre-buttons">
+        <button class="genre-btn active" onclick="showGenre('kpop', this)">
+          K-POP
+        </button>
+        <button class="genre-btn" onclick="showGenre('pop', this)">POP</button>
+        <button class="genre-btn" onclick="showGenre('hiphop', this)">
+          HIP-HOP
+        </button>
+        <button class="genre-btn" onclick="showGenre('band', this)">
+          BAND
+        </button>
+        <button class="genre-btn" onclick="showGenre('jazz', this)">
+          JAZZ
+        </button>
+        <button class="genre-btn" onclick="showGenre('jpop', this)">
+          J-POP
+        </button>
+      </section>
+
+      <section class="song-list" id="songList"></section>
+
+      <p class="notice">곡 제목의 듣기 버튼을 누르면 YouTube로 이동합니다.</p>
+    </main>
+
+    <footer>MOOV · MUSIC FOR YOUR MOOD</footer>
+
+    <script>
+      const musicData = {
+        kpop: [
+          {
+            title: "404 (new era)",
+            artist: "키키",
+            link: "https://www.youtube.com/watch?v=zhHB4dZTChw",
+          },
+          {
+            title: "영크크",
+            artist: "코르티스",
+            link: "https://www.youtube.com/watch?v=tCSBgOIA63M",
+          },
+          {
+            title: "2.0",
+            artist: "BTS",
+            link: "https://www.youtube.com/watch?v=_gyultVTesk",
+          },
+        ],
+
+        pop: [
+          {
+            title: "Cruel Summer",
+            artist: "Taylor Swift",
+            link: "https://www.youtube.com/watch?v=ic8j13piAhQ",
+          },
+          {
+            title: "thank u, next",
+            artist: "Ariana Grande",
+            link: "https://www.youtube.com/watch?v=gl1aHhXnN1k",
+          },
+          {
+            title: "Sunday Morning",
+            artist: "Maroon 5",
+            link: "https://www.youtube.com/watch?v=S2Cti12XBw4",
+          },
+        ],
+
+        hiphop: [
+          {
+            title: "OUTTA SPACE",
+            artist: "Sik-K, HAON, JMIN",
+            link: "https://www.youtube.com/watch?v=1VgzPnojhEg",
+          },
+          {
+            title: "Always Awake",
+            artist: "Beenzino",
+            link: "https://www.youtube.com/watch?v=iGWKNrtbF9I",
+          },
+          {
+            title: "Family Business",
+            artist: "Kanye West",
+            link: "https://www.youtube.com/watch?v=JwAjANmjajc",
+          },
+        ],
+
+        band: [
+          {
+            title: "Hollywood",
+            artist: "검정치마",
+            link: "https://www.youtube.com/watch?v=uuGtrxDsrws",
+          },
+          {
+            title: "밤이 깊었네",
+            artist: "크라잉넛",
+            link: "https://www.youtube.com/watch?v=aEib5H5XUzA",
+          },
+          {
+            title: "Wonderwall",
+            artist: "Oasis",
+            link: "https://www.youtube.com/watch?v=6hzrDeceEKc",
+          },
+        ],
+
+        jazz: [
+          {
+            title: "Just The Two Of Us",
+            artist: "Bill Withers",
+            link: "https://www.youtube.com/watch?v=VoEsEC2CLgE",
+          },
+          {
+            title: "Fly Me To The Moon",
+            artist: "Frank Sinatra",
+            link: "https://www.youtube.com/watch?v=mQR0bXO_yI8",
+          },
+          {
+            title: "Moondance",
+            artist: "Van Morrison",
+            link: "https://www.youtube.com/watch?v=6lFxGBB4UGU",
+          },
+        ],
+
+        jpop: [
+          {
+            title: "Some Like It Hot!!",
+            artist: "SPYAIR",
+            link: "https://www.youtube.com/watch?v=gqsMJ1wezOY",
+          },
+          {
+            title: "utatane",
+            artist: "Leina",
+            link: "https://www.youtube.com/watch?v=aS2B6tJCdiE",
+          },
+          {
+            title: "東京フラッシュ",
+            artist: "Vaundy",
+            link: "https://www.youtube.com/watch?v=SIuF37EWaLU",
+          },
+        ],
+      };
+
+      const genreName = {
+        kpop: "K-POP",
+        pop: "POP",
+        hiphop: "HIP-HOP",
+        band: "BAND",
+        jazz: "JAZZ",
+        jpop: "J-POP",
+      };
+
+      function showGenre(genre, clickedButton) {
+        const songList = document.getElementById("songList");
+        const buttons = document.querySelectorAll(".genre-btn");
+
+        buttons.forEach(function (button) {
+          button.classList.remove("active");
+        });
+
+        if (clickedButton) {
+          clickedButton.classList.add("active");
+        }
+
+        songList.innerHTML = "";
+
+        musicData[genre].forEach(function (song) {
+          songList.innerHTML += `
+          <div class="song-card">
+            <div class="genre-label">${genreName[genre]}</div>
+            <h3>${song.title}</h3>
+            <p>${song.artist}</p>
+            <a href="${song.link}" target="_blank">YouTube로 듣기</a>
+          </div>
+        `;
+        });
+      }
+
+      showGenre("kpop", document.querySelector(".genre-btn"));
+    </script>
+  </body>
+</html>

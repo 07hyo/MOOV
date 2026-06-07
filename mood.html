@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MOOV - 상황별 추천</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header>
+      <a href="index.html" class="logo">
+        <img src="moov.png" alt="MOOV" />
+      </a>
+
+      <nav>
+        <a href="index.html" class="active">HOME</a>
+        <a href="genre.html">GENRE</a>
+        <a href="mood.html">MOOD</a>
+        <a href="artist.html">ARTIST</a>
+        <a href="top10.html">TOP10</a>
+        <a href="login.html">LOGIN</a>
+      </nav>
+    </header>
+
+    <main class="main">
+      <!-- 메인 화면 -->
+      <section id="mainPage" class="page active">
+        <div class="title-section">
+          <div class="sub-title">SITUATION PLAYLIST</div>
+          <h1>지금 상황에 맞는<br />음악을 추천합니다</h1>
+          <p>
+            밤 산책, 드라이브, 공부, 운동, 울고 싶을 때 중 하나를
+            선택해보세요.<br />
+            상황에 어울리는 플레이리스트를 바로 확인할 수 있습니다.
+          </p>
+        </div>
+
+        <div class="situation-container">
+          <div class="situation-card night-card" onclick="showPage('night')">
+            <h2>밤산책</h2>
+          </div>
+
+          <div class="situation-card drive-card" onclick="showPage('drive')">
+            <h2>드라이브</h2>
+          </div>
+
+          <div class="situation-card study-card" onclick="showPage('study')">
+            <h2>공부</h2>
+          </div>
+
+          <div
+            class="situation-card workout-card bottom-card-1"
+            onclick="showPage('workout')"
+          >
+            <h2>운동</h2>
+          </div>
+
+          <div
+            class="situation-card cry-card bottom-card-2"
+            onclick="showPage('cry')"
+          >
+            <h2>울고 싶을 때</h2>
+          </div>
+        </div>
+      </section>
+
+      <!-- 밤 산책 -->
+      <section id="night" class="page">
+        <div class="playlist-box">
+          <h2>밤 산책</h2>
+
+          <ul class="song-list">
+            <li>
+              <a
+                href="https://www.youtube.com/watch?v=mKbxBfN7Bx0&list=RDmKbxBfN7Bx0&start_radio=1"
+                target="_blank"
+              >
+                n@di - 그 애가 떠나간 밤에
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://www.youtube.com/watch?v=n0ZB2XmNPW0&list=RDn0ZB2XmNPW0&start_radio=1"
+                target="_blank"
+              >
+                임재범 - 밤이 지나가면
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://www.youtube.com/watch?v=195rgH6-HyA&list=RD195rgH6-HyA&start_radio=1"
+                target="_blank"
+              >
+                짙은 - 해바라기
+              </a>
+            </li>
+          </ul>
+
+          <button class="back-btn" onclick="showPage('mainPage')">
+            이전으로
+          </button>
+        </div>
+      </section>
+
+      <!-- 드라이브 -->
+      <section id="drive" class="page">
+        <div class="playlist-box">
+          <h2>드라이브</h2>
+
+          <ul class="song-list">
+            <li>
+              <a
+                href="https://www.youtube.com/watch?v=r51SGiAeHns&list=RDr51SGiAeHns&start_radio=1"
+                target="_blank"
+              >
+                Jonas Brothers - What A Man Gotta Do
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://www.youtube.com/watch?v=MlZOFIRC9HA&list=RDMlZOFIRC9HA&start_radio=1"
+                target="_blank"
+              >
+                Oasis - Champagne Supernova
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://www.youtube.com/watch?v=xy-H6_cOUN8&list=RDxy-H6_cOUN8&start_radio=1"
+                target="_blank"
+              >
+                Muse - Starlight
+              </a>
+            </li>
+          </ul>
+
+          <button class="back-btn" onclick="showPage('mainPage')">
+            이전으로
+          </button>
+        </div>
+      </section>
+
+      <!-- 공부 -->
+      <section id="study" class="page">
+        <div class="playlist-box">
+          <h2>공부</h2>
+
+          <ul class="song-list">
+            <li>
+              <a
+                href="https://www.youtube.com/watch?v=CMbxzOQc0GI&list=RDCMbxzOQc0GI&start_radio=1"
+                target="_blank"
+              >
+                V - Christmas Tree
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://www.youtube.com/watch?v=rf5pVEU_qoU&list=RDrf5pVEU_qoU&start_radio=1"
+                target="_blank"
+              >
+                Lasse Lindh - Hush
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://www.youtube.com/watch?v=0qRigzKmkno&list=RD0qRigzKmkno&start_radio=1"
+                target="_blank"
+              >
+                10cm - 서랍
+              </a>
+            </li>
+          </ul>
+
+          <button class="back-btn" onclick="showPage('mainPage')">
+            이전으로
+          </button>
+        </div>
+      </section>
+
+      <!-- 운동 -->
+      <section id="workout" class="page">
+        <div class="playlist-box">
+          <h2>운동</h2>
+
+          <ul class="song-list">
+            <li>
+              <a
+                href="https://www.youtube.com/watch?v=ZF49-rKzTLk&list=RDZF49-rKzTLk&start_radio=1"
+                target="_blank"
+              >
+                CORTIS - Red Red
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://www.youtube.com/watch?v=IwF84ybuPhY&list=RDIwF84ybuPhY&start_radio=1"
+                target="_blank"
+              >
+                ALLDAY PROJECT - More Time
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://www.youtube.com/watch?v=SIrPmANnXv4&list=RDSIrPmANnXv4&start_radio=1"
+                target="_blank"
+              >
+                Charlie Puth - I Don't Think That I Like Her
+              </a>
+            </li>
+          </ul>
+
+          <button class="back-btn" onclick="showPage('mainPage')">
+            이전으로
+          </button>
+        </div>
+      </section>
+
+      <!-- 울고 싶을 때 -->
+      <section id="cry" class="page">
+        <div class="playlist-box">
+          <h2>울고 싶을 때</h2>
+
+          <ul class="song-list">
+            <li>
+              <a
+                href="https://www.youtube.com/watch?v=y6uTU5Yvi-Y&list=RDy6uTU5Yvi-Y&start_radio=1"
+                target="_blank"
+              >
+                박보람 - 혜화동
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://www.youtube.com/watch?v=rx0CBt56bFc&list=RDrx0CBt56bFc&start_radio=1"
+                target="_blank"
+              >
+                이한철 - 슈퍼스타
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://www.youtube.com/watch?v=1MPZRcyTrcU&list=RD1MPZRcyTrcU&start_radio=1"
+                target="_blank"
+              >
+                Randy Newman - You Got a Friend in Me
+              </a>
+            </li>
+          </ul>
+
+          <button class="back-btn" onclick="showPage('mainPage')">
+            이전으로
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <footer>MOOV · MUSIC FOR YOUR MOOD</footer>
+
+    <script>
+      function showPage(pageId) {
+        const pages = document.querySelectorAll(".page");
+
+        pages.forEach(function (page) {
+          page.classList.remove("active");
+        });
+
+        document.getElementById(pageId).classList.add("active");
+
+        window.scrollTo(0, 0);
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MOOV - TOP 10 음악 차트</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header>
+      <a href="index.html" class="logo">
+        <img src="moov.png" alt="MOOV" />
+      </a>
+
+      <nav>
+        <a href="index.html" class="active">HOME</a>
+        <a href="genre.html">GENRE</a>
+        <a href="mood.html">MOOD</a>
+        <a href="artist.html">ARTIST</a>
+        <a href="top10.html">TOP10</a>
+        <a href="login.html">LOGIN</a>
+      </nav>
+    </header>
+
+    <main class="main">
+      <!-- 메인 페이지 -->
+      <section id="mainPage" class="page active">
+        <div class="title-section">
+          <div class="sub-title">TOP 10 CHART</div>
+          <h1>지금 인기 있는<br />음악 차트</h1>
+          <p>
+            국내 차트, 글로벌 팝송, 찬양 TOP 10을 한눈에 확인해보세요.<br />
+            곡 제목을 누르면 YouTube로 바로 이동합니다.
+          </p>
+        </div>
+
+        <div class="chart-card-container">
+          <div class="chart-card melon-card" onclick="showPage('melon')">
+            <h2>
+              <span>K-CHART</span><br />
+              멜론<br />TOP 10
+            </h2>
+          </div>
+
+          <div class="chart-card pop-card" onclick="showPage('pop')">
+            <h2>
+              <span>POP MUSIC</span><br />
+              팝송<br />TOP 10
+            </h2>
+          </div>
+
+          <div class="chart-card ccm-card" onclick="showPage('ccm')">
+            <h2>
+              <span>CCM</span><br />
+              찬양<br />TOP 10
+            </h2>
+          </div>
+        </div>
+      </section>
+
+      <!-- 멜론 TOP 10 -->
+      <section id="melon" class="page">
+        <div class="chart-box">
+          <h2>멜론 TOP 10</h2>
+          <p class="chart-desc">
+            국내 인기곡을 기준으로 구성한 TOP 10 추천 리스트입니다.
+          </p>
+
+          <ul class="chart-list">
+            <li>
+              <a
+                href="https://www.youtube.com/watch?v=Jxgbfc89hNI&list=RDJxgbfc89hNI&start_radio=1"
+                target="_blank"
+              >
+                <span class="rank">1위</span> 갑자기 - 아이오아이
+              </a>
+            </li>
+
+            <li>
+              <a
+                href="https://www.youtube.com/watch?v=U6BDbXIah-Y&list=RDU6BDbXIah-Y&start_radio=1"
+                target="_blank"
+              >
+                <span class="rank">2위</span> REDRED - CORTIS
+              </a>
+            </li>
+
+            <li>
+              <a
+                href="https://www.youtube.com/watch?v=bMhDJ0S0OBA&list=RDbMhDJ0S0OBA&start_radio=1"
+                target="_blank"
+              >
+                <span class="rank">3위</span> It's Me - ILLIT
+              </a>
+            </li>
+
+            <li>
+              <a
+                href="https://www.youtube.com/watch?v=83C3TZ4Zm_o&list=RD83C3TZ4Zm_o&start_radio=1"
+                target="_blank"
+              >
+                <span class="rank">4위</span> LEMONADE - aespa
+              </a>
+            </li>
+
+            <li>
+              <a
+                href="https://www.youtube.com/watch?v=D54StAZFUrc&list=RDD54StAZFUrc&start_radio=1"
+                target="_blank"
+              >
+                <span class="rank">5위</span> 소문의 낙원 - AKMU
+              </a>
+            </li>
+
+            <li>
+              <a
+                href="https://www.youtube.com/watch?v=NOiyDlWl534&list=RDNOiyDlWl534&start_radio=1"
+                target="_blank"
+              >
+                <span class="rank">6위</span> 캐치 캐치 - YENA
+              </a>
+            </li>
+
+            <li>
+              <a
+                href="https://www.youtube.com/watch?v=VnqgmOJaMGc&list=RDVnqgmOJaMGc&start_radio=1"
+                target="_blank"
+              >
+                <span class="rank">7위</span> LOVE ATTACK - RESCENE
+              </a>
+            </li>
+
+            <li>
+              <a
+                href="https://www.youtube.com/watch?v=F7sGJVUrkjQ&list=RDF7sGJVUrkjQ&start_radio=1"
+                target="_blank"
+              >
+                <span class="rank">8위</span> RUDE! - Hearts2Hearts
+              </a>
+            </li>
+
+            <li>
+              <a
+                href="https://www.youtube.com/watch?v=eKtSbXHaqLM&list=RDeKtSbXHaqLM&start_radio=1"
+                target="_blank"
+              >
+                <span class="rank">9위</span> 사랑하게 될 거야 - 한로로
+              </a>
+            </li>
+
+            <li>
+              <a
+                href="https://www.youtube.com/watch?v=WPNxfUe16MI&list=RDWPNxfUe16MI&start_radio=1"
+                target="_blank"
+              >
+                <span class="rank">10위</span> Heavy Serenade - NMIXX
+              </a>
+            </li>
+          </ul>
+
+          <button class="back-btn" onclick="showPage('mainPage')">
+            이전으로
+          </button>
+        </div>
+      </section>
+
+      <!-- 팝송 TOP 10 -->
+      <section id="pop" class="page">
+        <div class="chart-box">
+          <h2>팝송 TOP 10</h2>
+          <p class="chart-desc">
+            글로벌 팝 음악을 중심으로 구성한 TOP 10 추천 리스트입니다.
+          </p>
+
+          <ul class="chart-list">
+            <li>
+              <a
+                href="https://www.youtube.com/watch?v=SD4yRDY9mek&list=RDSD4yRDY9mek&start_radio=1"
+                target="_blank"
+              >
+                <span class="rank">1위</span> Janice STFU - Drake
+              </a>
+            </li>
+
+            <li>
+              <a
+                href="https://www.youtube.com/watch?v=hLOheGDwD_0&list=RDhLOheGDwD_0&start_radio=1"
+                target="_blank"
+              >
+                <span class="rank">2위</span> Choosin' Texas - Ella Langley
+              </a>
+            </li>
+
+            <li>
+              <a
+                href="https://www.youtube.com/watch?v=Dg47eNL_Usw&list=RDDg47eNL_Usw&start_radio=1"
+                target="_blank"
+              >
+                <span class="rank">3위</span> Be Her - Ella Langley
+              </a>
+            </li>
+
+            <li>
+              <a
+                href="https://www.youtube.com/watch?v=MoR47PedfaU&list=RDMoR47PedfaU&start_radio=1"
+                target="_blank"
+              >
+                <span class="rank">4위</span> Shabang - Drake
+              </a>
+            </li>
+
+            <li>
+              <a
+                href="https://www.youtube.com/watch?v=UbbrZTfjkdk&list=RDUbbrZTfjkdk&start_radio=1"
+                target="_blank"
+              >
+                <span class="rank">5위</span> The Cure - Olivia Rodrigo
+              </a>
+            </li>
+
+            <li>
+              <a
+                href="https://www.youtube.com/watch?v=ipOSrQNrp1U&list=RDipOSrQNrp1U&start_radio=1"
+                target="_blank"
+              >
+                <span class="rank">6위</span> Ran To Atlanta - Drake feat.
+                Future & Molly Santana
+              </a>
+            </li>
+
+            <li>
+              <a
+                href="https://www.youtube.com/watch?v=FX1_FXlKxXY&list=RDFX1_FXlKxXY&start_radio=1"
+                target="_blank"
+              >
+                <span class="rank">7위</span> So Easy To Fall In Love - Olivia
+                Dean
+              </a>
+            </li>
+
+            <li>
+              <a
+                href="https://www.youtube.com/watch?v=mrV8kK5t0V8&list=RDmrV8kK5t0V8&start_radio=1"
+                target="_blank"
+              >
+                <span class="rank">8위</span> I Just Might - Bruno Mars
+              </a>
+            </li>
+
+            <li>
+              <a
+                href="https://www.youtube.com/watch?v=NetgARdLDhA&list=RDNetgARdLDhA&start_radio=1"
+                target="_blank"
+              >
+                <span class="rank">9위</span> Whisper My Name - Drake
+              </a>
+            </li>
+
+            <li>
+              <a
+                href="https://www.youtube.com/watch?v=oIv_Y2RPQ_A&list=RDoIv_Y2RPQ_A&start_radio=1"
+                target="_blank"
+              >
+                <span class="rank">10위</span> Man I Need - Olivia Dean
+              </a>
+            </li>
+          </ul>
+
+          <button class="back-btn" onclick="showPage('mainPage')">
+            이전으로
+          </button>
+        </div>
+      </section>
+
+      <!-- 찬양 TOP 10 -->
+      <section id="ccm" class="page">
+        <div class="chart-box">
+          <h2>찬양 TOP 10</h2>
+          <p class="chart-desc">
+            찬양과 CCM을 중심으로 구성한 TOP 10 추천 리스트입니다.
+          </p>
+
+          <ul class="chart-list">
+            <li>
+              <a
+                href="https://www.youtube.com/watch?v=GU6VfynUTuA&list=RDGU6VfynUTuA&start_radio=1"
+                target="_blank"
+              >
+                <span class="rank">1위</span> 베드로의 고백 - AGAPAO Worship
+              </a>
+            </li>
+
+            <li>
+              <a
+                href="https://www.youtube.com/watch?v=YnyY7dsWPg0&list=RDYnyY7dsWPg0&start_radio=1"
+                target="_blank"
+              >
+                <span class="rank">2위</span> 나의 하나님 - 예람워십
+              </a>
+            </li>
+
+            <li>
+              <a
+                href="https://www.youtube.com/watch?v=s3HySr8EoTY&list=RDs3HySr8EoTY&start_radio=1"
+                target="_blank"
+              >
+                <span class="rank">3위</span> 혼자 걷지 않을 거예요 - 예람워십
+              </a>
+            </li>
+
+            <li>
+              <a
+                href="https://www.youtube.com/watch?v=AmwX2-BIpRU&list=RDAmwX2-BIpRU&start_radio=1"
+                target="_blank"
+              >
+                <span class="rank">4위</span> 나는 주를 섬기는 것에 후회가
+                없습니다 - 피아워십
+              </a>
+            </li>
+
+            <li>
+              <a
+                href="https://www.youtube.com/watch?v=aZKVBRA_hAg&list=RDaZKVBRA_hAg&start_radio=1"
+                target="_blank"
+              >
+                <span class="rank">5위</span> 우리가 주를 더욱 사랑하고 - WELOVE
+              </a>
+            </li>
+
+            <li>
+              <a
+                href="https://www.youtube.com/watch?v=A_SEQKpeHVw&list=RDA_SEQKpeHVw&start_radio=1"
+                target="_blank"
+              >
+                <span class="rank">6위</span> 사랑한다 말하시네 - GIFTED
+              </a>
+            </li>
+
+            <li>
+              <a
+                href="https://www.youtube.com/watch?v=ovjWMKsks2Y&list=RDovjWMKsks2Y&start_radio=1"
+                target="_blank"
+              >
+                <span class="rank">7위</span> 하나님의 부르심 - 피아워십
+              </a>
+            </li>
+
+            <li>
+              <a
+                href="https://www.youtube.com/watch?v=TKSS0P4H2zQ&list=RDTKSS0P4H2zQ&start_radio=1"
+                target="_blank"
+              >
+                <span class="rank">8위</span> 주의 자녀로 산다는 것은 - GIFTED
+              </a>
+            </li>
+
+            <li>
+              <a
+                href="https://www.youtube.com/watch?v=pZuW2CV0mXY&list=RDpZuW2CV0mXY&start_radio=1"
+                target="_blank"
+              >
+                <span class="rank">9위</span> 은혜 - 손경민
+              </a>
+            </li>
+
+            <li>
+              <a
+                href="https://www.youtube.com/watch?v=EqDL2-OW1Z4&list=RDEqDL2-OW1Z4&start_radio=1"
+                target="_blank"
+              >
+                <span class="rank">10위</span> 어둔 날 다 지나고 - WELOVE
+              </a>
+            </li>
+          </ul>
+
+          <button class="back-btn" onclick="showPage('mainPage')">
+            이전으로
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <footer>MOOV · MUSIC FOR YOUR MOOD</footer>
+
+    <script>
+      function showPage(pageId) {
+        const pages = document.querySelectorAll(".page");
+
+        pages.forEach(function (page) {
+          page.classList.remove("active");
+        });
+
+        document.getElementById(pageId).classList.add("active");
+
+        window.scrollTo(0, 0);
+      }
+    </script>
+  </body>
+</html>

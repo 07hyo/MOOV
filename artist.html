@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MOOV - 가수 추천</title>
+<link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+     <header>
+      <a href="index.html" class="logo">
+        <img src="moov.png" alt="MOOV" />
+      </a>
+
+      <nav>
+        <a href="index.html" class="active">HOME</a>
+        <a href="genre.html">GENRE</a>
+        <a href="mood.html">MOOD</a>
+        <a href="artist.html">ARTIST</a>
+        <a href="top10.html">TOP10</a>
+        <a href="login.html">LOGIN</a>
+      </nav>
+    </header>
+
+    <main class="main">
+      <section class="title-section">
+        <div class="sub-title">기획자들의 PICK</div>
+        <h1>오늘의 무드를 바꿔줄<br />가수 추천</h1>
+        <p>
+          가수의 사진을 클릭하면 아티스트의 특징, 데뷔 정보, 대표곡을 확인할 수
+          있습니다.<br />
+          대표곡을 누르면 YouTube로 바로 이동합니다.
+        </p>
+      </section>
+
+      <section class="artist-container">
+        <div
+          class="artist-photo-card active-card"
+          onclick="showArtist('hanroro', this)"
+        >
+          <img src="hanroro.png" alt="한로로 사진" />
+          <h2>한로로</h2>
+          <p>청춘 감성 인디</p>
+        </div>
+
+        <div class="artist-photo-card" onclick="showArtist('jannabi', this)">
+          <img src="잔나비.png" alt="잔나비 사진" />
+          <h2>잔나비</h2>
+          <p>빈티지 밴드 사운드</p>
+        </div>
+
+        <div class="artist-photo-card" onclick="showArtist('gifted', this)">
+          <img src="gifted.png" alt="기프티드 사진" />
+          <h2>기프티드</h2>
+          <p>찬양 감성 보컬</p>
+        </div>
+
+        <div class="artist-photo-card" onclick="showArtist('justin', this)">
+          <img src="justinbieber.png" alt="저스틴 비버 사진" />
+          <h2>저스틴 비버</h2>
+          <p>글로벌 팝 아티스트</p>
+        </div>
+
+        <div class="artist-photo-card" onclick="showArtist('aleph', this)">
+          <img src="aleph.png" alt="알레프 사진" />
+          <h2>알레프</h2>
+          <p>차분한 감성 보컬</p>
+        </div>
+      </section>
+
+      <section id="hanroro" class="detail-box active">
+        <div class="detail-content">
+          <img src="hanroro.png" alt="한로로 사진" />
+
+          <div class="detail-text">
+            <h2>한로로</h2>
+            <div class="keyword">#청춘 #인디 #락</div>
+
+            <div class="artist-meta">
+              <p>
+                <strong>특징</strong>청춘의 불안, 고민, 흔들림을 솔직한 가사와
+                섬세한 보컬로 표현한다.
+              </p>
+              <p><strong>데뷔년도</strong>2022년</p>
+              <p><strong>데뷔곡</strong>입춘</p>
+            </div>
+
+            <h3 class="song-title">대표곡</h3>
+
+            <ul class="song-list">
+              <li>
+                <a
+                  href="https://youtu.be/pNi9PjmbUrI?si=NX1pkN43k5PtSbR5"
+                  target="_blank"
+                >
+                  입춘
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://youtu.be/h0KIWaUEIgQ?si=1fdDKFdLmnNYE6yo"
+                  target="_blank"
+                >
+                  사랑하게 될 거야
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://youtu.be/tKERw3_ked0?si=U8q-BjEQY0Vd-faJ"
+                  target="_blank"
+                >
+                  시간을 달리네
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="jannabi" class="detail-box">
+        <div class="detail-content">
+          <img src="잔나비.png" alt="잔나비 사진" />
+
+          <div class="detail-text">
+            <h2>잔나비</h2>
+            <div class="keyword">#밴드 #빈티지 #서정적</div>
+
+            <div class="artist-meta">
+              <p>
+                <strong>특징</strong>복고적인 밴드 사운드와 문학적인 가사로
+                따뜻하고 서정적인 분위기를 만든다.
+              </p>
+              <p><strong>데뷔년도</strong>2014년</p>
+              <p><strong>데뷔곡</strong>로켓트</p>
+            </div>
+
+            <h3 class="song-title">대표곡</h3>
+
+            <ul class="song-list">
+              <li>
+                <a
+                  href="https://youtu.be/GpQ222I1ULc?si=ctYEKloJ9bxcQOog"
+                  target="_blank"
+                >
+                  주저하는 연인들을 위해
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://youtu.be/SJUWooZnfVQ?si=EZ7pUqa7UjXLx2xy"
+                  target="_blank"
+                >
+                  꿈과 책과 힘과 벽
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://youtu.be/-RqRdRoEzJo?si=EeOHCgvTHg3UXfd8"
+                  target="_blank"
+                >
+                  She
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="gifted" class="detail-box">
+        <div class="detail-content">
+          <img src="gifted.png" alt="기프티드 사진" />
+
+          <div class="detail-text">
+            <h2>기프티드</h2>
+            <div class="keyword">#찬양 #CCM #위로</div>
+
+            <div class="artist-meta">
+              <p>
+  <p><strong>특징</strong>기독교적 메시지를 중심으로 따뜻한 위로와 신앙적 고백을 음악으로 전달한다.</p>
+  <p><strong>결성일</strong>2023년</p>
+  <p><strong>데뷔곡</strong>오 주여 당신 앞에</p>
+</div>
+            </div>
+
+            <h3 class="song-title">대표곡</h3>
+
+            <ul class="song-list">
+              <li>
+                <a
+                  href="https://youtu.be/f-GNJSX3VPQ?si=5jpfIj-C3eol4Nz1"
+                  target="_blank"
+                >
+                  주를 바라보며
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://youtu.be/eJGuXTbpoH4?si=WjHdTJybH525gp4l"
+                  target="_blank"
+                >
+                  내 몸은 구주의 성전이니
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://youtu.be/-Vojj6EMbhM?si=tlq-IFo_0iS8aF3X"
+                  target="_blank"
+                >
+                  나는 아버지를 닮았네
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="justin" class="detail-box">
+        <div class="detail-content">
+          <img src="justinbieber.png" alt="저스틴 비버 사진" />
+
+          <div class="detail-text">
+            <h2>저스틴 비버</h2>
+            <div class="keyword">#POP #R&B #글로벌</div>
+
+            <div class="artist-meta">
+              <p>
+                <strong>특징</strong>팝과 R&B를 넘나드는 부드러운 보컬과
+                대중적인 멜로디로 글로벌 팬층을 형성한다.
+              </p>
+              <p><strong>데뷔년도</strong>2009년</p>
+              <p><strong>데뷔곡</strong>One Time</p>
+            </div>
+
+            <h3 class="song-title">대표곡</h3>
+
+            <ul class="song-list">
+              <li>
+                <a
+                  href="https://youtu.be/oyEuk8j8imI?si=vB0uluxJsIT3VXAU"
+                  target="_blank"
+                >
+                  Love Yourself
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://youtu.be/D7cSpwelMvQ?si=i_GBEWJP-fZKDaMW"
+                  target="_blank"
+                >
+                  10,000 Hours
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://youtu.be/Fp7RNyd9HT4?si=lwzGZGsdYcO6fLMY"
+                  target="_blank"
+                >
+                  One Less Lonely Girl
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="aleph" class="detail-box">
+        <div class="detail-content">
+          <img src="aleph.png" alt="알레프 사진" />
+
+          <div class="detail-text">
+            <h2>알레프</h2>
+            <div class="keyword">#싱어송라이터 #인디 #감성</div>
+
+            <div class="artist-meta">
+              <p>
+                <strong>특징</strong>차분한 목소리와 감성적인 멜로디로 일상의
+                감정과 관계의 여운을 섬세하게 표현한다.
+              </p>
+              <p><strong>데뷔년도</strong>2017년</p>
+              <p><strong>데뷔곡</strong>Fall in Love Again</p>
+            </div>
+
+            <h3 class="song-title">대표곡</h3>
+
+            <ul class="song-list">
+              <li>
+                <a
+                  href="https://youtu.be/b7Pt4hHGi2I?si=ijPjgmGDVL3zmgWa"
+                  target="_blank"
+                >
+                  No One Told Me Why
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://youtu.be/qJskredt3ZE?si=lyo40LZP0mJU5RHH"
+                  target="_blank"
+                >
+                  Fall in Love Again
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://youtu.be/MihCtAOoZA4?si=4QLoEyCG5tZtPrH2"
+                  target="_blank"
+                >
+                  Sleep, by the sea
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>MOOV · MUSIC FOR YOUR MOOD</footer>
+
+    <script>
+      function showArtist(artistId, clickedCard) {
+        const detailBoxes = document.querySelectorAll(".detail-box");
+        const artistCards = document.querySelectorAll(".artist-photo-card");
+
+        detailBoxes.forEach(function (box) {
+          box.classList.remove("active");
+        });
+
+        artistCards.forEach(function (card) {
+          card.classList.remove("active-card");
+        });
+
+        document.getElementById(artistId).classList.add("active");
+        clickedCard.classList.add("active-card");
+      }
+    </script>
+  </body>
+</html>
